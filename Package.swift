@@ -1,10 +1,10 @@
-// swift-tools-version: 5.10
+// swift-tools-version: 6.4
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
-let version = "1.3.2"
-let checksum = "6b4cb0dd7aec1f812bc882fc6a987374b35a5c175990332639ac7bbdad4573bd"
+let version = "1.4.0"
+let checksum = "fc6fffbe86a6d13430e27c0a3ffd3f41cf813758243c64cf95e0ac53188748d5"
 
 let package = Package(
     name: "AdisonOfferwallGlobalNativeAd",
