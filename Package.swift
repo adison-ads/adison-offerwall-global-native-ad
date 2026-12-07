@@ -3,8 +3,8 @@
 
 import PackageDescription
 
-let version = "1.4.2"
-let checksum = "2a719708c4e071afd261b55d7ed134f1df672bbd7dd7d21725cb42ce0d8450b3"
+let version = "1.4.4"
+let checksum = "9d3e7e44747a175b13f2e27063ce2ee115cfaf935bb1e408effd03b390c3455d"
 
 let package = Package(
     name: "AdisonOfferwallGlobalNativeAd",
